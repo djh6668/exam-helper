@@ -1,0 +1,26 @@
+{
+  "layout": "compact",
+  "normal_pages": 3,
+  "cards": 7,
+  "pages": 2,
+  "verified_links": 27,
+  "index_pages": 1,
+  "return_links": 7,
+  "card_pages": {
+    "001": 2,
+    "002": 2,
+    "003": 2,
+    "004": 2,
+    "005": 2,
+    "006": 2,
+    "007": 2
+  },
+  "review": [
+    "006",
+    "007"
+  ],
+  "warnings": [],
+  "unused_blocks": [
+    "D1-L1"
+  ]
+}

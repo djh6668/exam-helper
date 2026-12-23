@@ -1,0 +1,100 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{max-width:880px;margin:auto;padding:22px;color:#122339;background:#f4f7f7;font:16px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,section,details{background:white;border-radius:15px;padding:18px 22px;margin:14px 0}
+header{background:#122339;color:white;border-top:6px solid #ffb22c}h1,h2,h3,p{margin:7px 0}
+header a{color:#78ecd7;margin-right:14px}a{color:#00695e}summary{cursor:pointer;font-weight:700}
+.chip{display:inline-block;border-radius:6px;background:#e3f6f1;padding:3px 9px;margin:3px 0;font-size:14px;text-decoration:none}
+small{color:#506476}b{color:#00695e}.warn{border-left:5px solid #da680c}article{padding:10px 0;border-top:1px solid #dde5e7}
+:target{outline:3px solid #ffb22c}details[open] summary{margin-bottom:10px}
+@media print{body{padding:0;background:white}section,article,details{break-inside:avoid}header,header a{color:#122339}}
+</style>
+<title>纸星工坊 / 生产计划速查 · 考前冲刺</title><header id="top"><small style="color:#ffcb66">小工具研究所　 /　考前冲刺</small><h1>纸星工坊 / 生产计划速查</h1>
+<nav><a href="#freq">跨卷考点</a><a href="#calc">计算专项</a><a href="#m30">30 分钟</a><a href="#m60">60 分钟</a><a href="#m180">180 分钟</a><a href="#recall">遮答案自测</a></nav></header>
+<section id="freq"><h2>跨卷考点</h2><p>已标卷别 3 套，纳入 6 张卡，共 7 张。一个标签在一套卷中最多计一次。仅描述样本，不预测考试。</p>
+<article><b>分母　2 / 3 套</b>　丙卷、甲卷<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a></article>
+<article><b>合格率　2 / 3 套</b>　丙卷、甲卷<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a></article>
+<article><b>产能　1 / 3 套</b>　甲卷<br><a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>优先级　1 / 3 套</b>　乙卷<br><a class="chip" href="#c007">007 同一时刻的加急订单如何排序</a></article>
+<article><b>加急　1 / 3 套</b>　乙卷<br><a class="chip" href="#c007">007 同一时刻的加急订单如何排序</a></article>
+<article><b>包装　1 / 3 套</b>　乙卷<br><a class="chip" href="#c006">006 每盒到底装几枚</a></article>
+<article><b>向上取整　1 / 3 套</b>　甲卷<br><a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+<article><b>库存　1 / 3 套</b>　甲卷<br><a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+<article><b>折叠　1 / 3 套</b>　甲卷<br><a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>抽检　1 / 3 套</b>　甲卷<br><a class="chip" href="#c002">002 抽检时分母怎么选</a></article>
+<article><b>版本差异　1 / 3 套</b>　乙卷<br><a class="chip" href="#c006">006 每盒到底装几枚</a></article>
+<article><b>瓶颈　1 / 3 套</b>　甲卷<br><a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>用纸数　1 / 3 套</b>　甲卷<br><a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+</section><section id="calc"><h2>计算专项</h2>
+<article><b>已有库存时还需多少张纸 · 复算</b><h3>用纸数 = 向上取整(max(需求 - 库存, 0) / 6)</h3>
+<p>变量　需求为目标件数，库存为现有成品</p>
+<p>单位　件、张，单张产量 6 件</p>
+<p>条件　只取整张，库存充足时无需用纸</p>
+<a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+<article><b>抽检时分母怎么选 · 复算</b><h3>合格率 = 合格件数 / 检验件数（检验件数大于零）</h3>
+<p>变量　合格件数和实际检验件数</p>
+<p>单位　件，结果写成百分数</p>
+<p>条件　同一批次，检验件数大于零</p>
+<a class="chip" href="#c002">002 抽检时分母怎么选</a></article>
+<article><b>丙卷样本的合格率 · 复算</b><h3>合格率 = 合格件数 / 检验件数（检验件数大于零）</h3>
+<p>变量　合格件数和实际检验件数</p>
+<p>单位　件，结果写成百分数</p>
+<p>条件　同一批次，检验件数大于零</p>
+<a class="chip" href="#c003">003 丙卷样本的合格率</a></article>
+<article><b>哪道工序限制整线产能 · 归纳</b><h3>稳定产能 = min(裁切产能, 折叠产能, 封装产能)</h3>
+<p>变量　三道工序各自的每小时产能</p>
+<p>单位　件/小时</p>
+<p>条件　工序并行，稳定供料</p>
+<a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+</section>
+<section id="m30"><h2>30 分钟冲刺</h2>
+<article><b>0–10 分钟</b>　先遮住答案，按关键词复述条件和结论<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+<article><b>10–20 分钟</b>　在纸上列式，检查单位，再看代入过程<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+<article><b>20–25 分钟</b>　对照出处核查分歧，缺证据的题保留待核<br><a class="chip" href="#c006">006 每盒到底装几枚</a></article>
+<article><b>25–30 分钟</b>　合上讲义重做，记录错因并再试一次<br><a class="chip" href="#c002">002 抽检时分母怎么选</a></article>
+</section>
+<section id="m60"><h2>60 分钟冲刺</h2>
+<article><b>0–20 分钟</b>　先遮住答案，按关键词复述条件和结论<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a> <a class="chip" href="#c004">004 瓶颈是什么</a> <a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>20–40 分钟</b>　在纸上列式，检查单位，再看代入过程<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a> <a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>40–50 分钟</b>　对照出处核查分歧，缺证据的题保留待核<br><a class="chip" href="#c006">006 每盒到底装几枚</a> <a class="chip" href="#c007">007 同一时刻的加急订单如何排序</a></article>
+<article><b>50–60 分钟</b>　合上讲义重做，记录错因并再试一次<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a></article>
+</section>
+<section id="m180"><h2>180 分钟冲刺</h2>
+<article><b>0–55 分钟</b>　先遮住答案，按关键词复述条件和结论<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a> <a class="chip" href="#c004">004 瓶颈是什么</a> <a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>55–120 分钟</b>　在纸上列式，检查单位，再看代入过程<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a> <a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+<article><b>120–145 分钟</b>　对照出处核查分歧，缺证据的题保留待核<br><a class="chip" href="#c006">006 每盒到底装几枚</a> <a class="chip" href="#c007">007 同一时刻的加急订单如何排序</a></article>
+<article><b>145–180 分钟</b>　合上讲义重做，记录错因并再试一次<br><a class="chip" href="#c002">002 抽检时分母怎么选</a> <a class="chip" href="#c003">003 丙卷样本的合格率</a> <a class="chip" href="#c001">001 已有库存时还需多少张纸</a> <a class="chip" href="#c004">004 瓶颈是什么</a> <a class="chip" href="#c005">005 哪道工序限制整线产能</a></article>
+</section>
+<h2 id="recall">遮答案自测</h2><p>点击题目展开答案。页码对应旁边的 guide.pdf。</p>
+<details id="c001" class=""><summary>001　甲卷 1　已有库存时还需多少张纸 · 复算</summary>
+<p>7 张。先扣库存，再算整张数。</p>
+<p>用纸数 = 向上取整(max(需求 - 库存, 0) / 6)</p>
+<p>(50 - 8) / 6 = 7。若余量不是 6 的倍数，要再加一张；库存充足时用纸数为零。</p>
+<small>第 2 页　D1-L2 / D2-L1</small>　<a href="#top">回到顶部</a></details>
+<details id="c002" class=""><summary>002　甲卷 2　抽检时分母怎么选 · 复算</summary>
+<p>95%。分母取抽检的 80 件。</p>
+<p>合格率 = 合格件数 / 检验件数（检验件数大于零）</p>
+<p>76 / 80 = 0.95。未抽检的 20 件不能当作不合格件。</p>
+<small>第 2 页　D1-L3 / D2-L2</small>　<a href="#top">回到顶部</a></details>
+<details id="c003" class=""><summary>003　丙卷 1　丙卷样本的合格率 · 复算</summary>
+<p>95%。</p>
+<p>合格率 = 合格件数 / 检验件数（检验件数大于零）</p>
+<p>114 / 120 = 0.95，换算为百分数是 95%。</p>
+<small>第 2 页　D1-L3 / D3-L1</small>　<a href="#top">回到顶部</a></details>
+<details id="c004" class=""><summary>004　　瓶颈是什么 · 原文</summary>
+<p>持续生产时，产能最低的工序是瓶颈。</p>
+<small>第 2 页　D1-L4</small>　<a href="#top">回到顶部</a></details>
+<details id="c005" class=""><summary>005　甲卷 3　哪道工序限制整线产能 · 归纳</summary>
+<p>折叠工序，每小时 60 件。</p>
+<p>稳定产能 = min(裁切产能, 折叠产能, 封装产能)</p>
+<p>假设各工序并行、供料稳定且单位一致。比较三道工序，折叠的产能最低。</p>
+<small>第 2 页　D1-L5 / D2-L3</small>　<a href="#top">回到顶部</a></details>
+<details id="c006" class="warn"><summary>006　乙卷 1　每盒到底装几枚 · 冲突</summary>
+<p>讲义写 12 枚，旧答案用 10 枚。</p>
+<p>两份材料的包装口径不同。先看试题是否指定版本，否则向授课人确认。</p>
+<small>第 2 页　D1-L6 / D2-L4</small>　<a href="#top">回到顶部</a></details>
+<details id="c007" class="warn"><summary>007　乙卷 2　同一时刻的加急订单如何排序 · 待核</summary>
+<p>缺少排序依据，暂无法判断。</p>
+<p>补查订单排序规则和交付期限。</p>
+<small>第 2 页　D1-L7 / D2-L5</small>　<a href="#top">回到顶部</a></details></html>
